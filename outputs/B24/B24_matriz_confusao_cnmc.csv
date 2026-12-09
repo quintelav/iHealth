@@ -1,0 +1,7 @@
+﻿Conjunto,Decisão do modelo,Real: LLA,Real: sem LLA,Total da linha
+C-NMC total (43 pacientes),Sinalizou LLA,19,1,20
+C-NMC total (43 pacientes),Não sinalizou LLA,4,19,23
+C-NMC (15 pacientes),Sinalizou LLA,10,0,10
+C-NMC (15 pacientes),Não sinalizou LLA,0,5,5
+C-NMC (28 pacientes novos),Sinalizou LLA,9,1,10
+C-NMC (28 pacientes novos),Não sinalizou LLA,4,14,18

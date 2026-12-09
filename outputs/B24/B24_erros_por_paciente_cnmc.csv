@@ -1,0 +1,6 @@
+﻿subconjunto,id_unidade,resultado,n_celulas,probabilidade_media,limiar_unidade,n_celulas_sinalizadas
+cnmc_val28,58,FN: LLA não sinalizada,96,0.6083038958333333,0.663134,44
+cnmc_val28,60,FN: LLA não sinalizada,18,0.5847658333333334,0.663134,10
+cnmc_val28,61,FN: LLA não sinalizada,7,0.6420501428571429,0.663134,4
+cnmc_val28,63,FN: LLA não sinalizada,83,0.6245840602409638,0.663134,48
+cnmc_val28,H28,FP: sem LLA sinalizado,9,0.7233386666666667,0.663134,6

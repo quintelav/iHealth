@@ -1,0 +1,29 @@
+# Ambientes locais e cache
+.venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+
+# Bases de entrada e cópias para Excel (obtenha conforme as licenças)
+/02_dados/**
+!/02_dados/README.md
+/03_planilhas_excel/**
+!/03_planilhas_excel/README.md
+*.zip
+
+# Planilhas que contêm dados detalhados derivados; não publicar sem revisar licença
+/outputs/planilhas/*.xlsx
+/outputs/planilhas/anexos_por_celula/
+/outputs/recortes_suspeitos_taleqani/recortes_suspeitos_taleqani.csv
+/outputs/planilhas/Base_Preparada_Laboratorios.xlsx
+
+# Duplicatas de trabalho
+/04_notebooks/* - Copia.csv
+
+# Renderizações e temporários
+**/_render_*/
+**/rendered/
+*.tmp
