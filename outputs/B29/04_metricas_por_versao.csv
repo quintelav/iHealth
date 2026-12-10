@@ -1,0 +1,80 @@
+﻿versao;data;descricao;conjunto;nivel;n;n_lla;auc;limiar;sensibilidade;especificidade;taxa_sinalizada;fonte
+v1.1;2026-09-02;Piloto: 200 imagens, 4 pacientes, CNN + PyCaret;piloto (split por imagem: tem vazamento);celula;200;;0,885;;;;;v1.1/RELATORIO.md
+v1.2;2026-09-02;2.300 imagens, 15 pacientes, comparação de validações;15 pacientes, holdout;celula;2300;;0,845;;;;;v1.2/RELATORIO.md
+v1.2;2026-09-02;2.300 imagens, 15 pacientes, comparação de validações;15 pacientes, k-fold agrupado por paciente;celula;2300;;0,689;;;;;v1.2/RELATORIO.md
+v1.2;2026-09-02;2.300 imagens, 15 pacientes, comparação de validações;15 pacientes, leave-one-out por paciente;celula;2300;;0,875;;;;;v1.2/RELATORIO.md
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);C-NMC 43 pacientes;celula;4046;2703;0,9321;0,4201;0,9353;0,7595;;calculado das predições
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);C-NMC 43 pacientes;paciente;43;23;0,9543;0,6343;0,8261;0,85;;calculado das predições
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);Taleqani inteiro (nunca visto);celula;16431;13901;0,7468;0,4201;0,7582;0,6111;;calculado das predições
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);Taleqani inteiro (nunca visto);campo;2921;2505;0,7627;;;;;calculado das predições
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);C-NMC 43 pacientes;celula;4046;2703;0,8697;0,512;0,9112;0,6217;;calculado das predições
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);C-NMC 43 pacientes;paciente;43;23;0,8913;0,641;0,8696;0,8;;calculado das predições
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);Taleqani inteiro (nunca visto);celula;16431;13901;0,774;0,512;0,8795;0,5621;;calculado das predições
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);Taleqani inteiro (nunca visto);campo;2921;2505;0,792;;;;;calculado das predições
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";C-NMC 43 pacientes;celula;4046;2703;0,8329;0,4222;0,9386;0,4929;;calculado das predições
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";C-NMC 43 pacientes;paciente;43;23;0,9283;0,5595;1,0;0,35;;calculado das predições
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";Taleqani inteiro (nunca visto);celula;16431;13901;0,7146;0,4222;0,7507;0,5759;;calculado das predições
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";Taleqani inteiro (nunca visto);campo;2921;2505;0,7022;;;;;calculado das predições
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);PBC linfocito;celula;607;0;;0,512;;0,048;;v4/comparacao_externa_v3_v4.csv
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);PBC linfocito;celula;607;0;;0,4201;;0,021;;v4/comparacao_externa_v3_v4.csv
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);LMU linfocito;celula;1969;0;;0,512;;0,725;;v4/comparacao_externa_v3_v4.csv
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);LMU linfocito;celula;1969;0;;0,4201;;0,81;;v4/comparacao_externa_v3_v4.csv
+v4_rgb;2026-09-23;v3 + normalização de cor e augmentation forte (experimento negativo);LMU mieloblasto;celula;3268;0;;0,512;;;0,636;v4/comparacao_externa_v3_v4.csv
+v3;2026-09-23;ResNet50, C-NMC completo, split por paciente (Kaggle GPU);LMU mieloblasto;celula;3268;0;;0,4201;;;0,582;v4/comparacao_externa_v3_v4.csv
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";PBC linfocito;celula;607;0;;0,4222;;0,911;;v4/comparacao_externa_v3_v4.csv
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";LMU linfocito;celula;1969;0;;0,4222;;0,391;;v4/comparacao_externa_v3_v4.csv
+v4_gray;2026-09-23;"v3 em tons de cinza (controle; experimento negativo)";LMU mieloblasto;celula;3268;0;;0,4222;;;0,717;v4/comparacao_externa_v3_v4.csv
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);C-NMC 43 pacientes;celula;4046;2703;0,9032;0,648;0,8365;0,8049;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);C-NMC 43 pacientes;paciente;43;23;0,9565;0,6631;0,8261;0,95;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);C-NMC 28 pacientes novos;celula;1867;1219;0,8261;0,648;0,8121;0,6682;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);C-NMC 28 pacientes novos;paciente;28;13;0,8974;0,6631;0,6923;0,9333;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);Taleqani teste;celula;4551;3826;0,9921;0,648;0,9232;0,9834;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);Taleqani teste;campo;686;587;0,9991;0,773;0,9267;1,0;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);ALL-IDB1 (3º centro, campos);celula;491;353;0,8792;0,648;0,2181;0,9928;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);ALL-IDB1 (3º centro, campos);campo;105;46;0,9399;0,773;0,0;1,0;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);ALL-IDB2 (3º centro, células);celula;260;130;0,8847;0,648;0,4615;0,9615;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);PBC linfocito;celula;607;0;;0,648;;0,8616;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);LMU linfocito;celula;1969;0;;0,648;;0,9624;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);LMU mieloblasto;celula;3268;0;;0,648;;;0,0802;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);MLL23 linfocito;celula;3000;0;;0,648;;0,6907;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);MLL23 linfocito reativo;celula;33;0;;0,648;;0,7576;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);MLL23 linfocito neoplasico;celula;180;0;;0,648;;;0,6833;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);KU-Optofil linfocito;celula;3000;0;;0,648;;0,9373;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);KU-Optofil linfocito reativo;celula;1038;0;;0,648;;0,7881;;calculado das predições
+v5_ft;2026-09-25;DinoBloom-S, C-NMC + Taleqani - EM PRODUÇÃO (mvp-1.0);KU-Optofil blasto;celula;814;0;;0,648;;;0,3415;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);C-NMC 43 pacientes;celula;4046;2703;0,9008;0,7985;0,7617;0,8533;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);C-NMC 43 pacientes;paciente;43;23;0,9435;0,7077;0,8261;0,8;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);C-NMC 28 pacientes novos;celula;1867;1219;0,8227;0,7985;0,7391;0,7423;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);C-NMC 28 pacientes novos;paciente;28;13;0,8769;0,7077;0,6923;0,7333;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);Taleqani teste;celula;4551;3826;0,9935;0,7985;0,9151;0,9931;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);Taleqani teste;campo;686;587;0,9997;0,8243;0,9063;1,0;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);ALL-IDB1 (3º centro, campos);celula;491;353;0,8748;0,7985;0,1926;0,9928;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);ALL-IDB1 (3º centro, campos);campo;105;46;0,9418;0,8243;0,0;1,0;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);ALL-IDB2 (3º centro, células);celula;260;130;0,903;0,7985;0,3923;0,9615;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);PBC linfocito;celula;607;0;;0,7985;;0,8995;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);LMU linfocito;celula;1969;0;;0,7985;;0,9695;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);LMU mieloblasto;celula;3268;0;;0,7985;;;0,0557;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);MLL23 linfocito;celula;3000;0;;0,7985;;0,753;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);MLL23 linfocito reativo;celula;33;0;;0,7985;;0,8182;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);MLL23 linfocito neoplasico;celula;180;0;;0,7985;;;0,6222;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);KU-Optofil linfocito;celula;3000;0;;0,7985;;0,9563;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);KU-Optofil linfocito reativo;celula;1038;0;;0,7985;;0,8921;;calculado das predições
+v6_s;2026-09-27;v5_ft treinado por mais épocas (candidato, não promovido);KU-Optofil blasto;celula;814;0;;0,7985;;;0,269;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);C-NMC 43 pacientes;celula;4046;2703;0,9099;0,7332;0,8535;0,8094;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);C-NMC 43 pacientes;paciente;43;23;0,9652;0,6708;0,913;0,75;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);C-NMC 28 pacientes novos;celula;1867;1219;0,8183;0,7332;0,8113;0,662;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);C-NMC 28 pacientes novos;paciente;28;13;0,9179;0,6708;0,8462;0,6667;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);Taleqani teste;celula;4551;3826;0,9938;0,7332;0,9046;0,9834;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);Taleqani teste;campo;686;587;0,995;0,7383;0,9676;0,9798;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);ALL-IDB1 (3º centro, campos);celula;491;353;0,8317;0,7332;0,2861;0,9783;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);ALL-IDB1 (3º centro, campos);campo;105;46;0,9528;0,7383;0,0;1,0;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);ALL-IDB2 (3º centro, células);celula;260;130;0,8289;0,7332;0,4923;0,9385;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);PBC linfocito;celula;607;0;;0,7332;;0,9736;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);LMU linfocito;celula;1969;0;;0,7332;;0,9355;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);LMU mieloblasto;celula;3268;0;;0,7332;;;0,1227;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);MLL23 linfocito;celula;3000;0;;0,7332;;0,634;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);MLL23 linfocito reativo;celula;33;0;;0,7332;;0,6364;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);MLL23 linfocito neoplasico;celula;180;0;;0,7332;;;0,4333;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);KU-Optofil linfocito;celula;3000;0;;0,7332;;0,9857;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);KU-Optofil linfocito reativo;celula;1038;0;;0,7332;;0,9538;;calculado das predições
+v6_b;2026-09-27;DinoBloom-B, modelo maior (candidato, não promovido);KU-Optofil blasto;celula;814;0;;0,7332;;;0,2445;calculado das predições

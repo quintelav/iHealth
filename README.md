@@ -30,7 +30,7 @@ O roteiro geral e a planilha central estão documentados em `01_documentacao/` e
 
 ## Entregas e estado
 
-As saídas disponíveis estão catalogadas em `outputs/README.md`. O notebook de ranking B28 está incluído como rascunho, mas a aba 12 da planilha local ainda precisa ser revisada e preenchida. O painel B29 não foi localizado na pasta do projeto.
+As saídas disponíveis estão catalogadas em `outputs/README.md`. O notebook de ranking B28 está incluído como rascunho, mas a aba 12 da planilha local ainda precisa ser revisada e preenchida. O painel B29 da Sprint 4 e seus arquivos de apoio estão organizados em `outputs/B29/`; confira os cálculos no Power BI antes de interpretar os indicadores.
 
 ## Reprodutibilidade e limitações
 
