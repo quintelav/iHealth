@@ -1,0 +1,189 @@
+---
+pagetitle: "iHealth / Demo Day FAP 2026"
+lang: pt-BR
+format:
+  revealjs:
+    width: 1500
+    height: 844
+    margin: 0
+    center: false
+    controls: false
+    menu: false
+    progress: false
+    transition: fade
+    embed-resources: true
+    theme: simple
+    include-in-header:
+      text: |
+        <style>
+        .reveal .slides section.slide {box-sizing:border-box;padding:193px 85px 90px;text-align:left;font:38px/1.21 Calibri,Arial,sans-serif;color:#211344}
+        .reveal .slides section.slide h2 {position:absolute;left:80px;top:17px;width:1110px;height:117px;display:flex;align-items:center;font:bold 50px/1.08 Arial;color:#33116e;letter-spacing:-1.6px;margin:0}
+        .reveal .slides section.slide.capa {padding:125px 105px 90px}
+        .reveal .slides section.slide.capa h2 {position:static;height:auto;margin-bottom:24px;color:#6114ba}
+        .reveal .slides section.slide p {margin:0 0 25px}
+        .reveal .slides strong {color:#5915ad}
+        .reveal .slides .pergunta {font:bold 77px/1.06 Arial;letter-spacing:-3px;max-width:1030px;margin-bottom:30px}
+        .reveal .slides .equipe {font-size:29px;margin-top:39px}
+        .reveal .slides .par {display:grid;grid-template-columns:493px 1fr;gap:42px;align-items:center;height:394px}
+        .reveal .slides .par img {width:100%;margin:0;max-width:100%;max-height:360px;object-fit:contain;display:block}
+        .reveal .slides .par p {margin:0!important}
+        .reveal .slides .par div {font-size:36px}
+        .reveal .slides .par b {display:block;font:bold 56px Arial;color:#5915ad;margin-bottom:8px}
+        .reveal .slides .fim {position:absolute;top:660px;left:85px;width:1250px;color:#50119b;font-size:37px;font-weight:bold}
+        .reveal .slides .fecho {font:bold 54px/1.1 Arial;color:#5313a7;letter-spacing:-1px;margin:42px 0;max-width:1220px}
+         .reveal .slides section.slide:not(.capa) h2 {position:absolute!important;inset:17px auto auto 47px!important;width:1164px!important;height:117px!important;box-sizing:border-box;display:flex!important;align-items:center;justify-content:center;text-align:center;padding:0!important;margin:0!important;transform:none!important;white-space:nowrap;z-index:2}
+        .reveal .slides .encerramento {display:grid;grid-template-columns:600px 620px;gap:58px;align-items:center;font-size:35px;line-height:1.2}
+        .reveal .slides .encerramento .fecho {font-size:42px;margin:30px 0}
+        .reveal .slides .contatos {background:#efe6fc;border-radius:32px;padding:32px 38px;font:30px/1.63 Calibri,Arial,sans-serif}
+        .reveal .slides .contatos strong {display:block;font:bold 36px/1.25 Arial;margin-bottom:14px}
+        .reveal .slides .contatos a {color:#421588;text-decoration:underline;text-underline-offset:4px}
+        </style>
+---
+
+## iHealth {data-background-image="aponti.png" .capa data-background-size="100% 100%"}
+
+
+
+<div class="pergunta">O que a inteligência artificial está enxergando?</div>
+
+A IA da iHealth ajuda a priorizar casos para revisão do hematologista. Nosso desafio era distinguir sinais de leucemia linfoblástica aguda (LLA) de características da fotografia.
+
+**43.619 células de 7 laboratórios em 6 países**
+
+::: {.equipe}
+**FAP 2026 / Análise de Dados / Turma 20 / Grupo 1 / Professor Vitor Lima**  
+Vitor Quintela, Lytuanne Costa, Jully Ene, Lucas Soares, Beatriz, Thiago Natividade e Yago Ferreira
+:::
+
+::: {.notes}
+**1. O desafio (0:00 a 0:55)**
+
+Uma inteligência artificial consegue identificar sinais de leucemia em uma imagem de sangue. Mas como podemos saber se ela está reconhecendo características da doença ou simplesmente reconhecendo o laboratório que produziu aquela imagem?
+
+*[Pausa breve]*
+
+Somos o grupo 1 da turma 20 de Análise de Dados da FAP. A iHealth desenvolveu uma inteligência artificial para ajudar hematologistas a decidir quais casos precisam de atenção prioritária na triagem da leucemia linfoblástica aguda, a LLA.
+
+Nossa missão era investigar quais padrões das imagens estavam associados à doença e como poderiam orientar a evolução da ferramenta. Recebemos um catálogo com mais de 43 mil células, dados de sete laboratórios de seis países e resultados de diferentes versões do modelo. E foi aí que começou a nossa investigação.
+
+**Fontes**  
+Documentação do projeto iHealth, seções 1 e 2. Pergunta de pesquisa, seção 1.
+:::
+
+## Quando começamos a questionar os dados {data-background-image="faixa.png" data-background-size="100% 100%"}
+
+A resolução da foto poderia dar pistas sobre a presença de LLA?
+
+<div class="par"><div><b>39 de 46</b>fotos com 2.560 pixels de largura no Taleqani eram de amostras sem LLA.<br><br>Comparamos o diâmetro em pixels antes e depois de fixar a resolução.</div><img src="diametro.png" alt="Diâmetro médio em pixels antes e depois do filtro de resolução no Taleqani."></div><div class="fim">A diferença de tamanho persistiu. Será que o mesmo padrão aparecia em outro laboratório?</div>
+
+::: {.notes}
+**2. O aprendizado (0:55 a 2:05)**
+
+Durante a formação, aprendemos a organizar dados, programar, construir visualizações e interpretar resultados. Com a iHealth, tivemos que reunir esses conhecimentos para responder a um problema real.
+
+Antes de programar, precisávamos entender o que um hematologista observa em uma célula. Estudamos conceitos de hematologia e investigamos características como tamanho, formato, textura e coloração.
+
+Ao comparar os laboratórios, percebemos diferenças na resolução e na iluminação das imagens. No Taleqani, das 46 imagens com largura de 2.560 pixels, 39 pertenciam ao grupo sem leucemia. Isso representa quase 85% daquele conjunto.
+
+*[Pausa breve]*
+
+Será que um algoritmo poderia aprender a classificar as imagens usando uma pista da própria fotografia?
+
+Essa pergunta mudou nossa maneira de analisar os dados. Passamos a investigar a origem dos padrões e a testar se as diferenças continuavam quando comparávamos apenas fotos da mesma resolução. No gráfico, a diferença de diâmetro entre os grupos persiste depois do filtro.
+
+**Fontes**  
+B20, conclusão sobre atalhos de laboratório. Base 07, largura de 2.560 pixels. Análise do Taleqani com resolução de 1024 × 768.
+:::
+
+## Quais padrões se repetiram? {data-background-image="faixa.png" data-background-size="100% 100%"}
+
+Comparamos em Python o diâmetro médio das células em pixels.
+
+<div class="par"><div><strong>Nos dois centros</strong>, o grupo com LLA apresentou células maiores, de tamanho mais uniforme e com cromatina mais fina e homogênea.<br><br>A relação do brilho e da cor com a LLA variou entre os centros.</div><img src="dados3.png" alt="Diâmetro médio em pixels com e sem LLA no C-NMC e no Taleqani."></div><div class="fim">Organizamos 30 padrões em um ranking e entregamos um painel em Power BI e um relatório de recomendações.</div>
+
+::: {.notes}
+**3. A investigação (2:05 a 3:05)**
+
+Para organizar a investigação, usamos o CRISP-DM, uma metodologia que orienta projetos de dados desde a compreensão do problema até a avaliação dos resultados.
+
+Auditamos as bases, investigamos inconsistências e usamos Python para comparar o que esperávamos encontrar com o que os dados mostravam.
+
+Nos dois centros, observamos que as células do grupo com LLA eram, em média, maiores e tinham tamanhos mais parecidos entre si. Também encontramos sinais de uma cromatina mais fina e homogênea. Já o brilho e a coloração se comportaram de formas diferentes entre os laboratórios.
+
+Consolidamos um ranking de 30 padrões, desenvolvemos um painel em Power BI e elaboramos recomendações para a iHealth.
+
+Mas ainda faltava responder a uma pergunta. Como a inteligência artificial se comportava diante de novos pacientes?
+
+**Fontes**  
+CRISP-DM iHealth. B19, B20 e B28. Relatório de recomendações da iHealth, resumo executivo.
+:::
+
+## O que a sensibilidade geral pode esconder? {data-background-image="faixa.png" data-background-size="100% 100%"}
+
+Quantos pacientes com LLA o modelo v5_ft sinalizou no C-NMC?
+
+<div class="par"><div><b>82,6%</b>19 dos 23 pacientes com LLA na amostra completa.<br><br><b>69,2%</b>9 dos 13 pacientes com LLA no subgrupo de pacientes novos.</div><img src="dados4.png" alt="Casos com e sem alerta na amostra completa e no subgrupo de novos pacientes."></div><div class="fim">Os quatro casos sem alerta estavam entre os pacientes novos. Isso só ficou claro quando analisamos o subgrupo.</div>
+
+::: {.notes}
+**4. O diferencial (3:05 a 3:55)**
+
+Quando avaliamos o modelo da iHealth no C-NMC, encontramos uma sensibilidade de aproximadamente 83%. Entre 23 pacientes com leucemia, o modelo sinalizou 19.
+
+Quando olhamos separadamente para os pacientes novos, que fazem parte dessa amostra, a sensibilidade ficou em cerca de 69%. Dos 13 pacientes com leucemia nesse grupo, quatro ficaram sem alerta.
+
+*[Pausa de dois segundos]*
+
+Foi aí que percebemos o que uma métrica geral pode esconder. Para quem precisa organizar uma fila de revisão, faz diferença saber quais casos ficaram de fora.
+
+Essa foi uma contribuição do grupo. Mostramos onde o desempenho merece atenção e quais resultados a iHealth precisa acompanhar na próxima avaliação.
+
+**Fonte**  
+B24, métricas e matriz de confusão do C-NMC. Amostra completa de 43 pacientes, incluindo 28 novos.
+:::
+
+## O que aprendemos a enxergar? {data-background-image="faixa.png" data-background-size="100% 100%"}
+
+<div class="encerramento">
+<div>
+Propomos testar a IA com novos pacientes em cada laboratório, com revisão de hematologistas.
+<div class="fecho">Começamos perguntando o que a IA enxergava. Também mudou a maneira como nós enxergamos os dados.</div>
+Aprendemos a testar hipóteses em equipe e a comunicar os limites da análise.
+</div>
+<div class="contatos">
+<strong>🙏 Obrigado à FAP e à iHealth!</strong>
+<strong>GitHub da equipe</strong>
+<div>Vitor Quintela - <a href="https://github.com/quintelav">@quintelav</a></div>
+<div>Lytuanne Costa - <a href="https://github.com/lytuanne">@lytuanne</a></div>
+<div>Thiago Natividade - <a href="https://github.com/thiagonati">@thiagonati</a></div>
+<div>Jully Ene - <a href="https://github.com/jullyeneleda">@jullyeneleda</a></div>
+<div>Beatriz - <a href="https://github.com/beatriz862">@beatriz862</a></div>
+<div>Yago Ferreira - <a href="https://github.com/YagoFDN">@YagoFDN</a></div>
+<div>Lucas Soares - <a href="https://github.com/lucas13cl">@lucas13cl</a></div>
+</div>
+</div>
+
+::: {.notes}
+**5. O legado (3:55 a 4:55)**
+
+Recomendamos à iHealth aprofundar a investigação dos padrões morfológicos, ampliar a coleta de dados e avaliar a ferramenta nas condições de cada laboratório, sempre com a participação de hematologistas.
+
+*[Pausa breve]*
+
+No início desta apresentação, perguntamos o que a inteligência artificial estava enxergando.
+
+Hoje, conseguimos indicar quais características merecem maior atenção, quais podem induzir o modelo ao erro e quais perguntas ainda precisam de resposta.
+
+E, durante essa investigação, também mudou a maneira como nós enxergamos os dados.
+
+Aprendemos a trabalhar em equipe, a questionar nossas próprias hipóteses e a comunicar resultados com responsabilidade.
+
+Entramos nessa formação para aprender análise de dados. E, ao longo desse projeto, aprendemos o que significa assumir a responsabilidade de ser um analista de dados.
+
+Muito obrigado à iHealth, à FAP e a todos que fizeram parte dessa trajetória.
+
+**Fonte**  
+Relatório de recomendações para o iHealth, resumo executivo.
+:::
+
+
+
