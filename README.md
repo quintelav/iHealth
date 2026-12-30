@@ -1,5 +1,7 @@
 # iHealth FAP
 
+### 🎤 [Visualizar apresentação do Pitch — iHealth](https://quintelav.github.io/iHealth/#/ihealth)
+
 Projeto de pesquisa sobre triagem de leucemia linfoblástica aguda (LLA) por imagens de esfregaços de sangue. O modelo estima a probabilidade de cada célula ser um linfoblasto e agrega os resultados por paciente ou campo para priorizar a revisão de um hematologista. O sistema é apoio à triagem; não fornece diagnóstico.
 
 ## Estrutura
