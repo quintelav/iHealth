@@ -22,7 +22,7 @@ format:
         .reveal .slides section.slide.capa h2 {position:static;height:auto;margin-bottom:24px;color:#6114ba}
         .reveal .slides section.slide p {margin:0 0 25px}
         .reveal .slides strong {color:#5915ad}
-        .reveal .slides .pergunta {font:bold 77px/1.06 Arial;letter-spacing:-3px;max-width:1030px;margin-bottom:30px}
+        .reveal .slides .pergunta {font:bold 69px/1.06 Arial;letter-spacing:-3px;max-width:1290px;margin-bottom:30px}
         .reveal .slides .equipe {font-size:29px;margin-top:39px}
         .reveal .slides .par {display:grid;grid-template-columns:493px 1fr;gap:42px;align-items:center;height:394px}
         .reveal .slides .par img {width:100%;margin:0;max-width:100%;max-height:360px;object-fit:contain;display:block}
@@ -44,9 +44,9 @@ format:
 
 
 
-<div class="pergunta">O que a inteligência artificial está enxergando?</div>
+<div class="pergunta">A inteligência artificial reconhece a leucemia ou o laboratório?</div>
 
-A IA da iHealth ajuda a priorizar casos para revisão do hematologista. Nosso desafio era distinguir sinais de leucemia linfoblástica aguda (LLA) de características da fotografia.
+Uma investigação sobre a confiabilidade da IA na triagem de leucemia linfoblástica aguda (LLA).
 
 **43.619 células de 7 laboratórios em 6 países**
 
@@ -58,9 +58,15 @@ Vitor Quintela, Lytuanne Costa, Jully Ene, Lucas Soares, Beatriz, Thiago Nativid
 ::: {.notes}
 **1. O desafio (0:00 a 0:55)**
 
-Uma inteligência artificial consegue identificar sinais de leucemia em uma imagem de sangue. Mas como podemos saber se ela está reconhecendo características da doença ou simplesmente reconhecendo o laboratório que produziu aquela imagem?
+Quando uma inteligência artificial analisa uma imagem de sangue, esperamos que ela seja capaz de identificar características associadas à leucemia.
+
+Mas o que aconteceria se essa inteligência artificial aprendesse a reconhecer a iluminação, a resolução ou a coloração das imagens produzidas por determinado laboratório?
+
+Será que ela continuaria apresentando o mesmo desempenho ao receber imagens de outro hospital?
 
 *[Pausa breve]*
+
+Foi esse um dos desafios que recebemos da iHealth durante nosso Projeto Integrador.
 
 Somos o grupo 1 da turma 20 de Análise de Dados da FAP. A iHealth desenvolveu uma inteligência artificial para ajudar hematologistas a decidir quais casos precisam de atenção prioritária na triagem da leucemia linfoblástica aguda, a LLA.
 
@@ -95,7 +101,7 @@ Essa pergunta mudou nossa maneira de analisar os dados. Passamos a investigar a 
 B20, conclusão sobre atalhos de laboratório. Base 07, largura de 2.560 pixels. Análise do Taleqani com resolução de 1024 × 768.
 :::
 
-## Quais padrões se repetiram? {data-background-image="faixa.png" data-background-size="100% 100%"}
+## Quais padrões se repetiram entre laboratórios? {data-background-image="faixa.png" data-background-size="100% 100%"}
 
 Comparamos em Python o diâmetro médio das células em pixels.
 
@@ -169,11 +175,11 @@ Recomendamos à iHealth aprofundar a investigação dos padrões morfológicos, 
 
 *[Pausa breve]*
 
-No início desta apresentação, perguntamos o que a inteligência artificial estava enxergando.
+Começamos essa investigação tentando compreender o que a inteligência artificial estava enxergando.
 
 Hoje, conseguimos indicar quais características merecem maior atenção, quais podem induzir o modelo ao erro e quais perguntas ainda precisam de resposta.
 
-E, durante essa investigação, também mudou a maneira como nós enxergamos os dados.
+E, ao longo dessa jornada, também mudou a maneira como nós enxergamos os dados.
 
 Aprendemos a trabalhar em equipe, a questionar nossas próprias hipóteses e a comunicar resultados com responsabilidade.
 
