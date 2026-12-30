@@ -1,0 +1,37 @@
+Modelo,Centro,Conjunto,Nível,N,Com LLA,N controles,Especificidade,Taxa de falso positivo
+Produção (v5_ft),ALL-IDB (Itália),ALL-IDB1 (campos),celula,491,353,138,0.9928,0.0072
+Produção (v5_ft),ALL-IDB (Itália),ALL-IDB1 (campos),campo,105,46,59,1,0
+Produção (v5_ft),ALL-IDB (Itália),ALL-IDB2 (células),celula,260,130,130,0.9615,0.0385
+Produção (v5_ft),C-NMC 2019 (Índia),C-NMC 15 pacientes,celula,2179,1484,695,0.9324,0.0676
+Produção (v5_ft),C-NMC 2019 (Índia),C-NMC 28 pacientes novos,celula,1867,1219,648,0.6682,0.3318
+Produção (v5_ft),KU-Optofil (Turquia),KU linfócitos,celula,3000,0,3000,0.9373,0.0627
+Produção (v5_ft),KU-Optofil (Turquia),KU linfócitos reativos,celula,1038,0,1038,0.7881,0.2119
+Produção (v5_ft),LMU (Alemanha),LMU linfócitos,celula,1969,0,1969,0.9624,0.0376
+Produção (v5_ft),MLL23 (Alemanha),MLL23 linfócitos,celula,3000,0,3000,0.6907,0.3093
+Produção (v5_ft),MLL23 (Alemanha),MLL23 linfócitos reativos,celula,33,0,33,0.7576,0.2424
+Produção (v5_ft),PBC (Espanha),PBC linfócitos,celula,607,0,607,0.8616,0.1384
+Produção (v5_ft),Taleqani (Irã),Taleqani teste,celula,4551,3826,725,0.9834,0.0166
+Candidato v6_s,ALL-IDB (Itália),ALL-IDB1 (campos),celula,491,353,138,0.9928,0.0072
+Candidato v6_s,ALL-IDB (Itália),ALL-IDB1 (campos),campo,105,46,59,1,0
+Candidato v6_s,ALL-IDB (Itália),ALL-IDB2 (células),celula,260,130,130,0.9615,0.0385
+Candidato v6_s,C-NMC 2019 (Índia),C-NMC 15 pacientes,celula,2179,1484,695,0.9568,0.0432
+Candidato v6_s,C-NMC 2019 (Índia),C-NMC 28 pacientes novos,celula,1867,1219,648,0.7423,0.2577
+Candidato v6_s,KU-Optofil (Turquia),KU linfócitos,celula,3000,0,3000,0.9563,0.0437
+Candidato v6_s,KU-Optofil (Turquia),KU linfócitos reativos,celula,1038,0,1038,0.8921,0.1079
+Candidato v6_s,LMU (Alemanha),LMU linfócitos,celula,1969,0,1969,0.9695,0.0305
+Candidato v6_s,MLL23 (Alemanha),MLL23 linfócitos,celula,3000,0,3000,0.753,0.247
+Candidato v6_s,MLL23 (Alemanha),MLL23 linfócitos reativos,celula,33,0,33,0.8182,0.1818
+Candidato v6_s,PBC (Espanha),PBC linfócitos,celula,607,0,607,0.8995,0.1005
+Candidato v6_s,Taleqani (Irã),Taleqani teste,celula,4551,3826,725,0.9931,0.0069
+Candidato v6_b,ALL-IDB (Itália),ALL-IDB1 (campos),celula,491,353,138,0.9783,0.0217
+Candidato v6_b,ALL-IDB (Itália),ALL-IDB1 (campos),campo,105,46,59,1,0
+Candidato v6_b,ALL-IDB (Itália),ALL-IDB2 (células),celula,260,130,130,0.9385,0.0615
+Candidato v6_b,C-NMC 2019 (Índia),C-NMC 15 pacientes,celula,2179,1484,695,0.9468,0.0532
+Candidato v6_b,C-NMC 2019 (Índia),C-NMC 28 pacientes novos,celula,1867,1219,648,0.662,0.338
+Candidato v6_b,KU-Optofil (Turquia),KU linfócitos,celula,3000,0,3000,0.9857,0.0143
+Candidato v6_b,KU-Optofil (Turquia),KU linfócitos reativos,celula,1038,0,1038,0.9538,0.0462
+Candidato v6_b,LMU (Alemanha),LMU linfócitos,celula,1969,0,1969,0.9355,0.0645
+Candidato v6_b,MLL23 (Alemanha),MLL23 linfócitos,celula,3000,0,3000,0.634,0.366
+Candidato v6_b,MLL23 (Alemanha),MLL23 linfócitos reativos,celula,33,0,33,0.6364,0.3636
+Candidato v6_b,PBC (Espanha),PBC linfócitos,celula,607,0,607,0.9736,0.0264
+Candidato v6_b,Taleqani (Irã),Taleqani teste,celula,4551,3826,725,0.9834,0.0166
