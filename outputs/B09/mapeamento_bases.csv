@@ -1,0 +1,5 @@
+arquivo,linhas,colunas,valores_ausentes
+04_metricas_por_versao.csv,79,13,176
+05_auditoria_por_laboratorio.csv,47,15,73
+07_base_padroes_paciente_campo.csv,3343,46,20226
+09_base_atributos_hematologista.csv,20414,30,214558
